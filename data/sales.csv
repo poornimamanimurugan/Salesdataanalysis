@@ -1,0 +1,11 @@
+Order_ID,Date,Product,Category,Price,Quantity,City
+101,2026-01-01,Laptop,Electronics,50000,2,Dubai
+102,2026-01-02,Mobile,Electronics,20000,3,Abu Dhabi
+103,2026-01-03,Tablet,Electronics,15000,2,Sharjah
+104,2026-01-04,Chair,Furniture,3000,5,Dubai
+105,2026-01-05,Table,Furniture,8000,2,Abu Dhabi
+106,2026-01-06,Laptop,Electronics,50000,1,Dubai
+107,2026-01-07,Mobile,Electronics,20000,4,Sharjah
+108,2026-01-08,Chair,Furniture,3000,3,Dubai
+109,2026-01-09,Table,Furniture,8000,2,Sharjah
+110,2026-01-10,Mobile,Electronics,20000,2,Abu Dhabi
